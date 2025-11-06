@@ -1,0 +1,37 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Mauri/Downloads/ALU.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Mauri/FSD_microprocesador_8bits/FSD_microprocesador_8bits.srcs/sources_1/new/CU.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module CU
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Mauri/FSD_microprocesador_8bits/FSD_microprocesador_8bits.srcs/sources_1/new/PC.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module PC
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Mauri/OneDrive/Imágenes/ITESO/Fundamentos de SD/P3_Decodificador_Hex_a_7seg/P3_Decodificador_Hex_a_7seg.srcs/sources_1/imports/Downloads/Practica_3.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Practica_3
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Mauri/OneDrive/Imágenes/ITESO/Fundamentos de SD/P5_five_bit_4x1_mux/P5_five_bit_4x1_mux.srcs/sources_1/new/five_bit_4x1_mux.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module five_bit_4x1_mux
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Mauri/FSD_microprocesador_8bits/FSD_microprocesador_8bits.srcs/sources_1/new/microprocesador_8bits.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module microprocesador_8bits
+WARNING: [VRFC 10-9336] redeclaration of ANSI port 'wdata_out' is not allowed [C:/Users/Mauri/FSD_microprocesador_8bits/FSD_microprocesador_8bits.srcs/sources_1/new/microprocesador_8bits.v:41]
+WARNING: [VRFC 10-9336] redeclaration of ANSI port 'wacc_out' is not allowed [C:/Users/Mauri/FSD_microprocesador_8bits/FSD_microprocesador_8bits.srcs/sources_1/new/microprocesador_8bits.v:44]
+WARNING: [VRFC 10-9336] redeclaration of ANSI port 'wCU_out' is not allowed [C:/Users/Mauri/FSD_microprocesador_8bits/FSD_microprocesador_8bits.srcs/sources_1/new/microprocesador_8bits.v:45]
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Mauri/Downloads/mux_2_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux_2_1
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Mauri/FSD_microprocesador_8bits/FSD_microprocesador_8bits.srcs/sources_1/new/mux_br.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux_br
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Mauri/FSD_microprocesador_8bits/FSD_microprocesador_8bits.srcs/sources_1/new/mux_pc.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux_pc
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Mauri/OneDrive/Imágenes/ITESO/Fundamentos de SD/P5_one_cold_decoder/P5_one_cold_decoder.srcs/sources_1/new/one_cold_decoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module one_cold_decoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Mauri/OneDrive/Imágenes/ITESO/Fundamentos de SD/P5_prescaler_2bit_counter/P5_prescaler_2bit_counter.srcs/sources_1/new/prescaler.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module prescaler
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Mauri/Downloads/ram.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ram
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Mauri/Downloads/register_8bits.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module register_8bits
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Mauri/Downloads/rom.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module rom
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Mauri/FSD_microprocesador_8bits/FSD_microprocesador_8bits.srcs/sources_1/new/sumador.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sumador
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Mauri/OneDrive/Imágenes/ITESO/Fundamentos de SD/P5_prescaler_2bit_counter/P5_prescaler_2bit_counter.srcs/sources_1/new/two_bit_counter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module two_bit_counter
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Mauri/FSD_microprocesador_8bits/FSD_microprocesador_8bits.srcs/sources_1/new/testbench.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module testbench

@@ -1,0 +1,25 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../../Downloads/ALU.v" \
+"../../../../FSD_microprocesador_8bits.srcs/sources_1/new/CU.v" \
+"../../../../FSD_microprocesador_8bits.srcs/sources_1/new/PC.v" \
+"../../../../../OneDrive/Imágenes/ITESO/Fundamentos de SD/P3_Decodificador_Hex_a_7seg/P3_Decodificador_Hex_a_7seg.srcs/sources_1/imports/Downloads/Practica_3.v" \
+"../../../../../OneDrive/Imágenes/ITESO/Fundamentos de SD/P5_five_bit_4x1_mux/P5_five_bit_4x1_mux.srcs/sources_1/new/five_bit_4x1_mux.v" \
+"../../../../FSD_microprocesador_8bits.srcs/sources_1/new/microprocesador_8bits.v" \
+"../../../../../Downloads/mux_2_1.v" \
+"../../../../FSD_microprocesador_8bits.srcs/sources_1/new/mux_br.v" \
+"../../../../FSD_microprocesador_8bits.srcs/sources_1/new/mux_pc.v" \
+"../../../../../OneDrive/Imágenes/ITESO/Fundamentos de SD/P5_one_cold_decoder/P5_one_cold_decoder.srcs/sources_1/new/one_cold_decoder.v" \
+"../../../../../OneDrive/Imágenes/ITESO/Fundamentos de SD/P5_prescaler_2bit_counter/P5_prescaler_2bit_counter.srcs/sources_1/new/prescaler.v" \
+"../../../../../Downloads/ram.v" \
+"../../../../../Downloads/register_8bits.v" \
+"../../../../../Downloads/rom.v" \
+"../../../../FSD_microprocesador_8bits.srcs/sources_1/new/sumador.v" \
+"../../../../../OneDrive/Imágenes/ITESO/Fundamentos de SD/P5_prescaler_2bit_counter/P5_prescaler_2bit_counter.srcs/sources_1/new/two_bit_counter.v" \
+"../../../../FSD_microprocesador_8bits.srcs/sources_1/new/testbench.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

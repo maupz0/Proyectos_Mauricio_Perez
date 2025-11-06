@@ -1,0 +1,22 @@
+Time resolution is 1 ps
+clk=0, reset=1, pc_out=zz, CU_out=000000000, acc_out=xx, data_out=xx
+clk=1, reset=1, pc_out=zz, CU_out=000000000, acc_out=00, data_out=xx
+clk=0, reset=0, pc_out=zz, CU_out=000000000, acc_out=00, data_out=xx
+clk=1, reset=0, pc_out=zz, CU_out=000000000, acc_out=00, data_out=xx
+clk=0, reset=0, pc_out=zz, CU_out=000000000, acc_out=00, data_out=xx
+clk=1, reset=0, pc_out=zz, CU_out=000000000, acc_out=00, data_out=xx
+clk=0, reset=0, pc_out=zz, CU_out=000000000, acc_out=00, data_out=xx
+clk=1, reset=0, pc_out=zz, CU_out=000000000, acc_out=00, data_out=xx
+clk=0, reset=0, pc_out=zz, CU_out=000000000, acc_out=00, data_out=xx
+clk=1, reset=0, pc_out=zz, CU_out=000000000, acc_out=00, data_out=xx
+clk=0, reset=0, pc_out=zz, CU_out=000000000, acc_out=00, data_out=xx
+clk=1, reset=0, pc_out=zz, CU_out=000000000, acc_out=00, data_out=xx
+clk=0, reset=0, pc_out=zz, CU_out=000000000, acc_out=00, data_out=xx
+clk=1, reset=0, pc_out=zz, CU_out=000000000, acc_out=00, data_out=xx
+clk=0, reset=0, pc_out=zz, CU_out=000000000, acc_out=00, data_out=xx
+clk=1, reset=0, pc_out=zz, CU_out=000000000, acc_out=00, data_out=xx
+clk=0, reset=0, pc_out=zz, CU_out=000000000, acc_out=00, data_out=xx
+clk=1, reset=0, pc_out=zz, CU_out=000000000, acc_out=00, data_out=xx
+clk=0, reset=0, pc_out=zz, CU_out=000000000, acc_out=00, data_out=xx
+clk=1, reset=0, pc_out=zz, CU_out=000000000, acc_out=00, data_out=xx
+$stop called at time : 100 ns : File "C:/Users/Mauri/FSD_microprocesador_8bits/FSD_microprocesador_8bits.srcs/sources_1/new/testbench.v" Line 69
